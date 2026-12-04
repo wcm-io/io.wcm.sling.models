@@ -3,6 +3,7 @@
 AEM Object Injector for Sling Models.
 
 [![Maven Central](https://img.shields.io/maven-central/v/io.wcm/io.wcm.sling.models)](https://repo1.maven.org/maven2/io/wcm/io.wcm.sling.models/)
+[![Maven Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdevops.wcm.io%2Fmaven-download-data%2Fartifact-download-data.json&query=%24%5B'io.wcm%3Aio.wcm.sling.models'%5D.downloads&label=downloads)](https://repo1.maven.org/maven2/io/wcm/io.wcm.sling.models/)
 
 
 ### Documentation
